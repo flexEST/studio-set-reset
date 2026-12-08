@@ -1,0 +1,11 @@
+{
+  "set": "interview-b",
+  "observations": [
+    {"id": "floor-rug", "state": "located", "cm": [2, 0]},
+    {"id": "guest-chair", "state": "absent"},
+    {"id": "side-table", "state": "located", "cm": [113, 45]},
+    {"id": "glass-coaster", "state": "unobserved"},
+    {"id": "foam-backdrop-marker", "state": "located", "cm": [-74.5, 10]},
+    {"id": "spare-clapper", "state": "located", "cm": [75, 25]}
+  ]
+}

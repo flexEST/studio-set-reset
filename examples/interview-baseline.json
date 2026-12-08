@@ -1,0 +1,11 @@
+{
+  "set": "interview-b",
+  "props": [
+    {"id": "floor-rug", "cm": [0, 0], "tolerance_cm": 1.5, "priority": 2, "after": []},
+    {"id": "guest-chair", "cm": [55, 30], "tolerance_cm": 2, "priority": 1, "after": ["floor-rug"]},
+    {"id": "side-table", "cm": [110, 45], "tolerance_cm": 3, "priority": 2, "after": []},
+    {"id": "glass-coaster", "cm": [111, 44], "tolerance_cm": 1, "priority": 3, "after": ["side-table"]},
+    {"id": "foam-backdrop-marker", "cm": [-75, 10], "tolerance_cm": 1, "priority": 1, "after": []},
+    {"id": "cue-card", "cm": [102, 50], "tolerance_cm": 2, "priority": 4, "after": ["side-table"]}
+  ]
+}
